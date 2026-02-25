@@ -1,0 +1,402 @@
+{
+  "RAVDESS-L2-ARCTIC-UA-Speech": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.1969562573404858,
+        "davies_bouldin": 1.6470022053329243,
+        "calinski_harabasz": 160.01867196507087
+      },
+      "Linguistic": {
+        "silhouette": 0.06195458837746089,
+        "davies_bouldin": 3.079731449916293,
+        "calinski_harabasz": 34.73120322860127
+      },
+      "Pathological": {
+        "silhouette": 0.1294540168573627,
+        "davies_bouldin": 2.0710896842733804,
+        "calinski_harabasz": 75.66162856171286
+      }
+    },
+    "trust": {
+      "Emotional": 0.9636858141160028,
+      "Linguistic": 0.8135882599580713,
+      "Pathological": 0.9259055206149546
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.9219457174082517,
+        "std": 0.08669632771971587
+      },
+      "Linguistic": {
+        "mean": 0.5550254604216798,
+        "std": 0.18205177842930287
+      },
+      "Pathological": {
+        "mean": 0.829850490171246,
+        "std": 0.15575426901127878
+      }
+    },
+    "confound_overlap": 0.206,
+    "permutation_null": {
+      "mean": 0.07691333333333333,
+      "std": 0.008778334440858104,
+      "p5": 0.062,
+      "p95": 0.09136666666666665
+    },
+    "pca_agreement": {
+      "Emotional": 0.5995611607145732,
+      "Linguistic": 0.1733855681098737,
+      "Pathological": 0.3275162752256556
+    }
+  },
+  "RAVDESS-L2-ARCTIC-MDVR-KCL": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.34028694513264574,
+        "davies_bouldin": 1.2140843084271693,
+        "calinski_harabasz": 26.37449541257918
+      },
+      "Linguistic": {
+        "silhouette": 0.07248923008167556,
+        "davies_bouldin": 2.3917667071848814,
+        "calinski_harabasz": 5.22052557221061
+      },
+      "Pathological": {
+        "silhouette": 0.15275037480903736,
+        "davies_bouldin": 1.6475213072182007,
+        "calinski_harabasz": 11.88406986866399
+      }
+    },
+    "trust": {
+      "Emotional": 0.887709991158267,
+      "Linguistic": 0.7988505747126436,
+      "Pathological": 0.8259946949602122
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.8176891297317042,
+        "std": 0.10883533634884278
+      },
+      "Linguistic": {
+        "mean": 0.19890352493270833,
+        "std": 0.10811080094952923
+      },
+      "Pathological": {
+        "mean": 0.4591800835921013,
+        "std": 0.24608388648297472
+      }
+    },
+    "confound_overlap": 0.1794871794871795,
+    "permutation_null": {
+      "mean": 0.04516025641025641,
+      "std": 0.01769854846267719,
+      "p5": 0.019230769230769232,
+      "p95": 0.07692307692307693
+    },
+    "pca_agreement": {
+      "Emotional": 0.366063868193902,
+      "Linguistic": 0.39145677645539256,
+      "Pathological": 0.23248572911261028
+    }
+  },
+  "RAVDESS-GMU-UA-Speech": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.1969562573404858,
+        "davies_bouldin": 1.6470022053329243,
+        "calinski_harabasz": 160.01867196507087
+      },
+      "Linguistic": {
+        "silhouette": 0.06961964480471151,
+        "davies_bouldin": 2.9643465512851694,
+        "calinski_harabasz": 42.21661808455926
+      },
+      "Pathological": {
+        "silhouette": 0.1294540168573627,
+        "davies_bouldin": 2.0710896842733804,
+        "calinski_harabasz": 75.66162856171286
+      }
+    },
+    "trust": {
+      "Emotional": 0.9636858141160028,
+      "Linguistic": 0.8107678546471,
+      "Pathological": 0.9259055206149546
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.9219457174082517,
+        "std": 0.08669632771971587
+      },
+      "Linguistic": {
+        "mean": 0.7703994652997126,
+        "std": 0.15656185031145742
+      },
+      "Pathological": {
+        "mean": 0.829850490171246,
+        "std": 0.15575426901127878
+      }
+    },
+    "confound_overlap": 0.13533333333333333,
+    "permutation_null": {
+      "mean": 0.07554,
+      "std": 0.008691602588450276,
+      "p5": 0.06066666666666667,
+      "p95": 0.08936666666666665
+    },
+    "pca_agreement": {
+      "Emotional": 0.5995611607145732,
+      "Linguistic": 0.371252313917823,
+      "Pathological": 0.3275162752256556
+    }
+  },
+  "RAVDESS-GMU-MDVR-KCL": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.34028694513264574,
+        "davies_bouldin": 1.2140843084271693,
+        "calinski_harabasz": 26.37449541257918
+      },
+      "Linguistic": {
+        "silhouette": 0.10399492755064701,
+        "davies_bouldin": 2.225126021497527,
+        "calinski_harabasz": 6.551789336646006
+      },
+      "Pathological": {
+        "silhouette": 0.15275037480903736,
+        "davies_bouldin": 1.6475213072182007,
+        "calinski_harabasz": 11.88406986866399
+      }
+    },
+    "trust": {
+      "Emotional": 0.887709991158267,
+      "Linguistic": 0.8116710875331565,
+      "Pathological": 0.8259946949602122
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.8176891297317042,
+        "std": 0.10883533634884278
+      },
+      "Linguistic": {
+        "mean": 0.5215156933947485,
+        "std": 0.25825175656472715
+      },
+      "Pathological": {
+        "mean": 0.4591800835921013,
+        "std": 0.24608388648297472
+      }
+    },
+    "confound_overlap": 0.15384615384615385,
+    "permutation_null": {
+      "mean": 0.04663461538461539,
+      "std": 0.01790215457412298,
+      "p5": 0.019230769230769232,
+      "p95": 0.08333333333333333
+    },
+    "pca_agreement": {
+      "Emotional": 0.366063868193902,
+      "Linguistic": 0.42306792717615194,
+      "Pathological": 0.23248572911261028
+    }
+  },
+  "IEMOCAP-L2-ARCTIC-UA-Speech": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.20653164475418365,
+        "davies_bouldin": 1.5298961657111259,
+        "calinski_harabasz": 162.65279385756443
+      },
+      "Linguistic": {
+        "silhouette": 0.06195458837746089,
+        "davies_bouldin": 3.079731449916293,
+        "calinski_harabasz": 34.73120322860127
+      },
+      "Pathological": {
+        "silhouette": 0.1294540168573627,
+        "davies_bouldin": 2.0710896842733804,
+        "calinski_harabasz": 75.66162856171286
+      }
+    },
+    "trust": {
+      "Emotional": 0.9486839972047519,
+      "Linguistic": 0.8135882599580713,
+      "Pathological": 0.9259055206149546
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.8518011840916134,
+        "std": 0.10730022499989789
+      },
+      "Linguistic": {
+        "mean": 0.5550254604216798,
+        "std": 0.18205177842930287
+      },
+      "Pathological": {
+        "mean": 0.829850490171246,
+        "std": 0.15575426901127878
+      }
+    },
+    "confound_overlap": 0.206,
+    "permutation_null": {
+      "mean": 0.07691333333333333,
+      "std": 0.008778334440858104,
+      "p5": 0.062,
+      "p95": 0.09136666666666665
+    },
+    "pca_agreement": {
+      "Emotional": 0.31814921736365664,
+      "Linguistic": 0.1733855681098737,
+      "Pathological": 0.3275162752256556
+    }
+  },
+  "IEMOCAP-L2-ARCTIC-MDVR-KCL": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.2567582236835343,
+        "davies_bouldin": 1.402327455429785,
+        "calinski_harabasz": 15.767607410218647
+      },
+      "Linguistic": {
+        "silhouette": 0.07248923008167556,
+        "davies_bouldin": 2.3917667071848814,
+        "calinski_harabasz": 5.22052557221061
+      },
+      "Pathological": {
+        "silhouette": 0.15275037480903736,
+        "davies_bouldin": 1.6475213072182007,
+        "calinski_harabasz": 11.88406986866399
+      }
+    },
+    "trust": {
+      "Emotional": 0.8482758620689655,
+      "Linguistic": 0.7988505747126436,
+      "Pathological": 0.8259946949602122
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.6998571507257633,
+        "std": 0.18575463894265318
+      },
+      "Linguistic": {
+        "mean": 0.19890352493270833,
+        "std": 0.10811080094952923
+      },
+      "Pathological": {
+        "mean": 0.4591800835921013,
+        "std": 0.24608388648297472
+      }
+    },
+    "confound_overlap": 0.1794871794871795,
+    "permutation_null": {
+      "mean": 0.04516025641025641,
+      "std": 0.01769854846267719,
+      "p5": 0.019230769230769232,
+      "p95": 0.07692307692307693
+    },
+    "pca_agreement": {
+      "Emotional": 0.4192352901540051,
+      "Linguistic": 0.39145677645539256,
+      "Pathological": 0.23248572911261028
+    }
+  },
+  "IEMOCAP-GMU-UA-Speech": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.20653164475418365,
+        "davies_bouldin": 1.5298961657111259,
+        "calinski_harabasz": 162.65279385756443
+      },
+      "Linguistic": {
+        "silhouette": 0.06961964480471151,
+        "davies_bouldin": 2.9643465512851694,
+        "calinski_harabasz": 42.21661808455926
+      },
+      "Pathological": {
+        "silhouette": 0.1294540168573627,
+        "davies_bouldin": 2.0710896842733804,
+        "calinski_harabasz": 75.66162856171286
+      }
+    },
+    "trust": {
+      "Emotional": 0.9486839972047519,
+      "Linguistic": 0.8107678546471,
+      "Pathological": 0.9259055206149546
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.8518011840916134,
+        "std": 0.10730022499989789
+      },
+      "Linguistic": {
+        "mean": 0.7703994652997126,
+        "std": 0.15656185031145742
+      },
+      "Pathological": {
+        "mean": 0.829850490171246,
+        "std": 0.15575426901127878
+      }
+    },
+    "confound_overlap": 0.13533333333333333,
+    "permutation_null": {
+      "mean": 0.07554,
+      "std": 0.008691602588450276,
+      "p5": 0.06066666666666667,
+      "p95": 0.08936666666666665
+    },
+    "pca_agreement": {
+      "Emotional": 0.31814921736365664,
+      "Linguistic": 0.371252313917823,
+      "Pathological": 0.3275162752256556
+    }
+  },
+  "IEMOCAP-GMU-MDVR-KCL": {
+    "clustering": {
+      "Emotional": {
+        "silhouette": 0.2567582236835343,
+        "davies_bouldin": 1.402327455429785,
+        "calinski_harabasz": 15.767607410218647
+      },
+      "Linguistic": {
+        "silhouette": 0.10399492755064701,
+        "davies_bouldin": 2.225126021497527,
+        "calinski_harabasz": 6.551789336646006
+      },
+      "Pathological": {
+        "silhouette": 0.15275037480903736,
+        "davies_bouldin": 1.6475213072182007,
+        "calinski_harabasz": 11.88406986866399
+      }
+    },
+    "trust": {
+      "Emotional": 0.8482758620689655,
+      "Linguistic": 0.8116710875331565,
+      "Pathological": 0.8259946949602122
+    },
+    "stability": {
+      "Emotional": {
+        "mean": 0.6998571507257633,
+        "std": 0.18575463894265318
+      },
+      "Linguistic": {
+        "mean": 0.5215156933947485,
+        "std": 0.25825175656472715
+      },
+      "Pathological": {
+        "mean": 0.4591800835921013,
+        "std": 0.24608388648297472
+      }
+    },
+    "confound_overlap": 0.15384615384615385,
+    "permutation_null": {
+      "mean": 0.04663461538461539,
+      "std": 0.01790215457412298,
+      "p5": 0.019230769230769232,
+      "p95": 0.08333333333333333
+    },
+    "pca_agreement": {
+      "Emotional": 0.4192352901540051,
+      "Linguistic": 0.42306792717615194,
+      "Pathological": 0.23248572911261028
+    }
+  }
+}
